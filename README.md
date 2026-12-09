@@ -28,6 +28,11 @@ See [USAGE.md](USAGE.md) for the full installation and voting guide, [TECHNICAL.
 
 Close the game and run `UninstallCrowdPlay.exe` from its game folder. Each season has its own uninstaller. It checks the installed-file manifest, removes files owned by Crowd Play Respawned and known generated settings, and leaves original game files in place. It stops for review if an owned file was changed after installation.
 
+## Summarised technical overview diagram (Credit: Ahmed Khaleel)
+
+<img width="5480" height="8320" alt="diagram" src="https://github.com/user-attachments/assets/877321e5-c262-4812-98ca-a8853c5bcd84" />
+
+
 ## Source and rebuilding
 
 The project code is available here under [PolyForm Noncommercial 1.0.0](LICENSE.md). That license applies to project-owned code and artwork; bundled third-party components keep their own licenses. [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt) identifies those components and their notices.
