@@ -2,14 +2,11 @@
 
 # Crowd Play Respawned
 
-# Download Link: https://github.com/xM4KRO/Story-Mode-Crowd-Play-Respawned/releases/tag/v1.0.0
+[![Download Latest Release](https://img.shields.io/badge/Download-CrowdPlay--Respawned.exe-2ea44f?style=for-the-badge&logo=github)](https://github.com/xM4KRO/Story-Mode-Crowd-Play-Respawned/releases/latest)
 
+> **Download:** Grab `CrowdPlay-Respawned.exe` from the [**Latest Release**](https://github.com/xM4KRO/Story-Mode-Crowd-Play-Respawned/releases/latest) page (under **Assets**).
 
-YouTube Showcase Link: https://www.youtube.com/watch?v=5s3w1kBAH7M
-
-Project Update: https://youtu.be/W8oxyxVTitw?is=dQ0SVvpV6v91tjvp
-
-Reddit Post: https://www.reddit.com/r/MinecraftStoryMode/comments/1x3h8dm/title_i_revived_crowdplay_for_s2_and_introduced/
+[YouTube Showcase](https://www.youtube.com/watch?v=5s3w1kBAH7M) • [Project Update](https://youtu.be/W8oxyxVTitw) • [Reddit Thread](https://www.reddit.com/r/MinecraftStoryMode/comments/1x3h8dm/title_i_revived_crowdplay_for_s2_and_introduced/)
 
 Crowd Play Respawned adds browser voting to the supported 64-bit Windows GOG releases of *Minecraft: Story Mode* Season 1 and Season 2. A host plays the game while guests use a phone or desktop browser to vote on story choices or host-created polls. The same installation supports a local network room and an Online room using a Cloudflare Quick Tunnel.
 
